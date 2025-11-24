@@ -1,0 +1,256 @@
+body{
+    font-family: "Poppins";
+    background:linear-gradient(to bottom, #0B0014, #d50040);
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    z-index: 1000;
+    top: 0%;
+    position: fixed;
+    width: 100%;
+    background-color: #10001d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header div{
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    height: 100px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.hex-Contenedor {
+    position: relative;
+}
+
+.hex-btn {
+    font-size: 13px;
+    width: 75px;
+    height: 70px;
+    background-color: #3d0063;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    clip-path: polygon(
+        50% 0%,
+        93% 25%,
+        93% 75%,
+        50% 100%,
+        7% 75%,
+        7% 25%
+    );
+}
+
+.hex-btn:hover {
+    background-color: #ff004c;
+    transform: scale(1.05);
+}
+
+.submenu {
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #3d0063;
+    border-radius: 10px;
+    display: none;
+    flex-direction: column;
+    padding: 10px 0;
+    width: 150px;
+}
+
+.submenu a {
+    margin: 10px;
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    display: block;
+    text-align: center;
+}
+
+.submenu a:hover {
+    width: 70%;
+    border-radius: 10px;
+    background-color: #ff004c;
+}
+
+.hex-Contenedor:hover .submenu {
+    display: flex;
+}
+
+.busqueda{
+    width: 200px;
+    margin-right: 20px;
+    padding: 10px 15px;
+    border: 2px solid rgb(63, 63, 63);
+    background: transparent;
+    color: white;
+    border-radius: 20px;
+}
+
+.sesion{
+    border-radius: 100%;
+    height: 50px;
+    margin-right: 10px;
+}
+
+main{
+    margin-top: 150px;
+}
+
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+section:nth-of-type(1) { animation-delay: 0.2s; }
+section:nth-of-type(2) { animation-delay: 0.4s; }
+section:nth-of-type(3) { animation-delay: 0.6s; }
+section:nth-of-type(4) { animation-delay: 0.8s; }
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.Inicio{
+    margin-left: 12%;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Inicio div{
+    width: 25%;
+}
+
+.crypto-list-section {
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    background: #0f0f0f;
+    color: white;
+    border-radius: 15px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.crypto-list-section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.crypto-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.crypto-item {
+    background: #1a1a1a;
+    display: grid;
+    grid-template-columns: 1fr 120px 80px; 
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.crypto-item:hover {
+    background: #222;
+    transform: scale(1.01);
+}
+
+.crypto-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.crypto-item img {
+    width: 32px;
+    height: 32px;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.symbol {
+    color: #bbb;
+    margin-left: 5px;
+}
+
+.price {
+    font-size: 1.1rem;
+}
+
+.change {
+    font-weight: bold;
+}
+
+.positive {
+    color: #3cff7b;
+}
+
+.negative {
+    color: #ff5757;
+}
+
+.footer {
+    background-color: #10001d;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.footer-left {
+    font-size: 0.9rem;
+}
+
+.footer-center {
+    position: absolute;
+    left: 50%;
+}
+
+.footer-icon {
+    width: 50px;
+    height: auto;
+}
+
+.footer-right {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-right a {
+    color: white;
+}
